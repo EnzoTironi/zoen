@@ -1,7 +1,7 @@
 # Zoen Fly all-in-one: Postgres 18 + RustFS (S3) + Zoen server on one volume.
 # Build context: repository root. Do NOT recreate Managed Postgres / Tigris.
 
-FROM node:24.20.0-trixie-slim@sha256:50c3b2f6988dfc307b86e5301d69611af31f4789bdf232863b07d3b02fe55ae0 AS build
+FROM node:26.14.0-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS build
 WORKDIR /app
 RUN apt-get update && apt-get install --no-install-recommends --yes python3 && rm -rf /var/lib/apt/lists/*
 RUN npm install --global pnpm@11.25.0
